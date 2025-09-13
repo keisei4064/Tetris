@@ -14,7 +14,7 @@
 
 ## プレイ動画
 
-
+https://github.com/user-attachments/assets/f4c7fbe2-6908-4cbc-a35c-2128c205b8e6
 
 ## 注意
 
