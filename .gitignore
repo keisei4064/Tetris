@@ -1,0 +1,72 @@
+# ===== Visual Studio / MSBuild =====
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# IntelliSense / precompiled headers
+ipch/
+**/ipch/
+
+# Build output / intermediate files
+[Bb]in/
+[Oo]bj/
+build/
+out/
+Debug/
+Release/
+x64/
+x86/
+*/Debug/
+*/Release/
+
+# MSBuild / Visual C++ generated files
+*.tlog
+*.lastbuildstate
+*.log
+*.iobj
+*.idb
+*.ipdb
+*.pdb
+*.obj
+*.exe
+*.dll
+*.lib
+*.exp
+
+# Visual C++ precompiled header files
+*.pch
+*.gch
+
+# Visual Studio Code
+.vscode/
+
+# User/temp files
+*.tmp
+*.temp
+~$*
+Thumbs.db
+desktop.ini
+
+# OneDrive / Windows shortcut clutter
+*.lnk
+
+# ===== DXライブラリ関連（バイナリ/ライブラリはリポジトリに含めない） =====
+**/DxLib_VC/**/bin/
+**/DxLib_VC/**/*.lib
+**/DxLib_VC/**/*.dll
+**/DxLib_VC/**/DxLib.lib
+**/DxLib_VC/**/DxLib.dll
+
+# もしプロジェクト直下に static/shared ライブラリファイルを置いているなら無視
+/*.lib
+/*.dll
+
+# ===== その他補助 =====
+# Visual Studio の自動生成ファイル等
+*.cache
+*.sdf
+*.opensdf
